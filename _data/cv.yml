@@ -28,20 +28,52 @@
 - title: Publications
   type: time_table
   contents:
-    - title: Enhancing LLMs Decision-making for Supply Chain with Cluster and RAG
+    - title: Flat-Consensus Diffusion for Robust Data Reshaping under Noisy Evaluator
+      year: 2026
+      description:
+        - Hongyu Cao, Kunpeng Liu, Fei Xie, Sandip Ray
+        - IEEE BigData 2026 (Regular Paper), arXiv:2609.32696
+    - title: Fundus to Fluorescein Angiography Video Generation as a Retinal Generative Foundation Model
+      year: 2026
+      description:
+        - Weiyi Zhang, Jiancheng Yang, Ruoyu Chen, Siyu Huang, Pusheng Xu, Xiaolan Chen, Ziwei Wang, Shanfu Lu, Hongyu Cao, et al.
+        - npj Digital Medicine
+    - title: Structured Memory and Role-Aware Decision Making for Supply Chain Transportation
       year: 2025
       description:
         - Hongyu Cao, Haoyue Bai, Yanjie Fu
-        - Accepted at BigData 2025
+        - IEEE BigData 2025
     - title: "Desentiment: A New Method to Control Sentimental Tendency During Summary Generation"
-      year: 2024
+      year: 2025
       description:
         - Hongyu Cao, Jinlong Li
-        - Accepted at MDPI Information
+        - Information 16(6):453
+
+- title: Preprints and Manuscripts Under Review
+  type: time_table
+  contents:
+    - title: "Parking Without Building: Agentic AI for Parking Planning Through Urban Contradiction Reasoning"
+      year: 2026
+      description:
+        - Hongyu Cao, David A. King, Xinyuan Wang, Arun Vignesh Malarkkan, Kunpeng Liu, Dongjie Wang, Yanjie Fu
+    - title: "Mitigating Shortcut Reasoning in Language Models: A Gradient-Aware Training Approach"
+      year: 2026
+      description:
+        - Hongyu Cao, Kunpeng Liu, Dongjie Wang, Yanjie Fu
+        - arXiv:2603.20899
+    - title: "Sim2Act: Robust Simulation-to-Decision Learning via Adversarial Calibration and Group-Relative Perturbation"
+      year: 2026
+      description:
+        - Hongyu Cao, Jinghan Zhang, Kunpeng Liu, Dongjie Wang, Feng Xia, Haifeng Chen, Xia Hu, Yanjie Fu
+        - arXiv:2603.09053
 
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - IEEE BigData 2026 Student Travel Award (US$800)
+        - Graduate Research Assistantship, School of Computing, Clemson University (2026 - 2028)
     - year: 2023
       items:
         - USTC Scholarship (Autumn 2023)
