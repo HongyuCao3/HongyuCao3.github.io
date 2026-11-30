@@ -1,4 +1,6 @@
 # Social media links and usernames
 email: hcao2@clemson.edu # your email address
 github_username: HongyuCao3 # your GitHub user name
-rss_icon: true # set to true to show the RSS icon
+scholar_userid: ibwI988AAAAJ # Google Scholar user ID
+orcid_id: 0009-0003-0830-4201 # ORCID ID
+rss_icon: false # set to true to show the RSS icon (turn on once the blog has posts)

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper "Enhancing LLMs Decision-making for Supply Chain with Cluster and RAG" accepted at <strong>BigData 2025</strong>!
+Paper "Structured Memory and Role-Aware Decision Making for Supply Chain Transportation" accepted at <strong>IEEE BigData 2025</strong>!

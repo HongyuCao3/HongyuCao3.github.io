@@ -2,7 +2,7 @@
 layout: page
 title: Desentiment
 description: Controlling sentiment tendency during abstractive summarization
-importance: 2
+importance: 5
 category: work
 related_publications: true
 ---

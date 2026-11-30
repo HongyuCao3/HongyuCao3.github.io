@@ -2,7 +2,7 @@
 layout: page
 title: Shortcut-Aware Reasoning Training
 description: Gradient-aware training that detects and mitigates shortcut reasoning in language models
-importance: 1
+importance: 4
 category: work
 github: https://github.com/HongyuCao3/short-cut-aware-data-centric-reasoning
 related_publications: true
