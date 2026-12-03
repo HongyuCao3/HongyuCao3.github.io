@@ -11,3 +11,5 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# Private, non-public materials (advising/meeting decks) — never publish to the site
+private_meetings/

@@ -51,7 +51,7 @@
     - title: "Desentiment: A New Method to Control Sentimental Tendency During Summary Generation"
       year: 2025
       description:
-        - Hongyu Cao, Jinlong Li
+        - Hongyu Cao*, Jinlong Li* (*equal contribution)
         - Information 16(6):453
 
 - title: Preprints and Manuscripts Under Review
@@ -87,33 +87,72 @@
       items:
         - USTC Scholarship (Autumn 2022)
 
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Robust Data-Centric AI under Noisy Evaluation
+      institution: Clemson University, advised by Dr. Kunpeng Liu
+      year: 2026 - Present
+      description:
+        - Proposed flat-consensus diffusion, a feature transformation search method that stays reliable when the evaluator scoring candidate representations is noisy.
+        - Led the method design, all experiments, and the writing as first author; accepted as a regular paper at IEEE BigData 2026 with a Student Travel Award.
+    - title: Reliable Decision-Making with Learned Models
+      institution: In collaboration with Dr. Yanjie Fu, Dr. Kunpeng Liu, and Dr. Dongjie Wang
+      year: 2025 - Present
+      description:
+        - Developed structured memory and role-aware decision making for LLM agents in supply chain transportation (IEEE BigData 2025).
+        - Developed Sim2Act, which makes decisions robust to errors in learned simulators via adversarial calibration and group-relative perturbation.
+        - Developed an agentic AI framework for urban parking planning based on contradiction reasoning.
+        - Led the method design, experiments, and writing as first author on all three works.
+    - title: Faithful Reasoning in Language Models
+      institution: In collaboration with Dr. Kunpeng Liu, Dr. Dongjie Wang, and Dr. Yanjie Fu
+      year: 2026 - Present
+      description:
+        - Proposed a gradient-aware training approach that detects and mitigates shortcut reasoning, where models rely on surface patterns instead of logical inference.
+        - Led the method design, experiments, and writing as first author; code released publicly.
+    - title: Sentiment-Controllable Summarization
+      institution: University of Science and Technology of China, Master's research
+      year: 2023 - 2025
+      description:
+        - Proposed Desentiment, a method to control the sentiment tendency of generated summaries (Information, 2025).
+        - Led the method design, experiments, and writing as co-first and corresponding author.
+    - title: Retinal Generative Foundation Model (Collaborative Project)
+      institution: Collaboration with The Hong Kong Polytechnic University
+      year: 2024
+      description:
+        - Contributed to manuscript writing and editing (npj Digital Medicine, 2026).
+
+- title: Presentations
+  type: time_table
+  contents:
+    - title: Flat-Consensus Diffusion for Robust Data Reshaping under Noisy Evaluator
+      institution: IEEE BigData 2026, Phoenix, AZ, USA
+      year: Dec 2026
+
+- title: Industry Experience
+  type: time_table
+  contents:
+    - title: Natural Language Processing Intern (part-time)
+      institution: iFlytek, Institute of Artificial Intelligence, Hefei, China
+      year: 2022 - 2023
+
 - title: Skills
   type: nested_list
   contents:
-    - title: Programming Languages
+    - title: Research Methods
       items:
-        - Python
-        - C++
-        - MATLAB
-    - title: Machine Learning
+        - Auto Feature Transformation
+        - Latent Diffusion
+        - Guided Generation
+    - title: LLMs and Agents
       items:
-        - Deep Learning
-        - Contrastive Learning
-        - Prompt Learning
-    - title: LLMs
-      items:
-        - LoRA Finetuning
+        - LoRA Fine-tuning
         - Retrieval-Augmented Generation (RAG)
-    - title: Tools and Frameworks
-      items:
-        - PyTorch
-        - NLTK
-        - Scikit-learn
+        - Agentic Reasoning
 
-- title: Academic Interests
+- title: Research Interests
   type: list
   contents:
-    - Deep Learning
-    - Machine Learning
-    - Large Language Models (LLMs)
-    - Natural Language Processing
+    - Robust data-centric AI under noisy evaluation
+    - Reliable decision-making with learned models (simulators and LLM agents)
+    - Faithful reasoning in language models
